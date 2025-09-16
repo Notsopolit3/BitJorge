@@ -1,0 +1,241 @@
+body {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    padding: 12px 8px;
+    color: pink;
+    z-index: 5;
+    transition: background-color 0.5s ease;
+}
+
+.navbar .title {
+    font-size: 1.9em;
+    font-weight: bold;
+    transform: translate(17px, 0px);
+}
+
+.navbar svg {
+    width: 30px;
+    height: 30px;
+    stroke: black;
+    transform: translate(-25px, 0px);
+}
+
+.container {
+    padding: 110px;
+}
+
+.container2 {
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+    margin-left: 55px;
+}
+
+.container2 fieldset {
+    border-radius: 18px;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    width: 0px;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: row;
+    height: 700px;
+    background-color: white;
+    border: 0.1em solid black;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.5s ease;
+    margin-bottom: 60px;
+}
+
+.box1:hover {
+    transform: translate(0px, -14px);
+    transition: 0.5s ease;
+}
+
+.image {
+    flex: 1;
+    background-image: url('img2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.text {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.5rem;
+    text-align: justify;
+}
+
+.boxes img {
+    height: 170px;
+    border-radius: 9px;
+}
+
+.boxes {
+    width: 215px;
+    border: 0.1em solid black;
+    border-radius: 18px;
+    padding: 17px;
+    transition: 0.5s ease;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: justify;
+}
+
+.boxes:hover {
+    transform: translate(0px, -12px);
+    transition: 0.5s ease;
+}
+
+.dark-mode {
+    background-color: rgb(17, 18, 20);
+    color: white;
+}
+
+.light-mode {
+    background-color: white;
+    color: pink;
+}
+
+/* Icon Styling */
+.size-6 {
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* Animation */
+.icon-animation {
+    transform: scale(1.2);
+}
+
+/* Light/Dark transition */
+.transition-dark-mode {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.transition-dark-mode.active {
+    opacity: 1;
+}
+
+.navbar svg {
+    stroke: currentColor;
+    /* Use currentColor for stroke */
+    fill: none;
+    /* Ensure fill is none, because we only need the stroke */
+}
+
+/* Light mode text color */
+.light-mode svg {
+    color: black;
+    /* Set icon stroke to black in light mode */
+}
+
+/* Dark mode text color */
+.dark-mode svg {
+    color: white;
+    /* Set icon stroke to white in dark mode */
+}
+
+/* Light mode for .box1 */
+.light-mode .box1 {
+    background-color: #ffffff;
+    color: pink;
+}
+
+/* Dark mode for .box1 */
+.dark-mode .box1 {
+    background-color: rgb(35, 37, 40);
+    color: white;
+}
+
+.dark-mode .boxes {
+    background-color: rgb(35, 37, 40);
+    color: white;
+}
+
+.dark-mode .footer {
+    background-color: rgb(17, 18, 20);
+    color: white;
+    transition: background-color 0.5s ease;
+}
+
+.footer {
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    transition: background-color 0.5s ease;
+}
+
+.footer-link {
+    color: black;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+.bx {
+    font-size: 17px;
+}
+
+.dark-mode .bx {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .box1 {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .image {
+        flex: none;
+        height: 400px;
+    }
+
+    .text {
+        padding: 20px;
+        font-size: 1.2rem;
+    }
+
+    .container {
+        padding: 35px;
+    }
+
+    .container2 fieldset {
+        flex-direction: column;
+    }
+
+    .container2 {
+        display: flex;
+        flex-direction: column;
+        gap: 0px;
+    }
+}
