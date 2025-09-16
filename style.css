@@ -118,7 +118,6 @@ body {
     color: pink;
 }
 
-/* Icon Styling */
 .size-6 {
     width: 2rem;
     height: 2rem;
@@ -126,12 +125,10 @@ body {
     transition: transform 0.3s ease;
 }
 
-/* Animation */
 .icon-animation {
     transform: scale(1.2);
 }
 
-/* Light/Dark transition */
 .transition-dark-mode {
     opacity: 0;
     transition: opacity 0.5s ease;
@@ -143,30 +140,22 @@ body {
 
 .navbar svg {
     stroke: currentColor;
-    /* Use currentColor for stroke */
     fill: none;
-    /* Ensure fill is none, because we only need the stroke */
 }
 
-/* Light mode text color */
 .light-mode svg {
     color: black;
-    /* Set icon stroke to black in light mode */
 }
 
-/* Dark mode text color */
 .dark-mode svg {
     color: white;
-    /* Set icon stroke to white in dark mode */
 }
 
-/* Light mode for .box1 */
 .light-mode .box1 {
     background-color: #ffffff;
     color: pink;
 }
 
-/* Dark mode for .box1 */
 .dark-mode .box1 {
     background-color: rgb(35, 37, 40);
     color: white;
@@ -209,6 +198,7 @@ body {
     color: white;
 }
 
+/*FOR RESPONSIVE OF THE WEBSITE*/
 @media (max-width: 768px) {
     .box1 {
         flex-direction: column;
@@ -236,6 +226,8 @@ body {
     .container2 {
         display: flex;
         flex-direction: column;
+        align-items: center;
         gap: 0px;
+        margin: 0px;
     }
 }
